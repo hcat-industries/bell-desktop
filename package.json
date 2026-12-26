@@ -1,0 +1,14 @@
+{
+  "name": "bell-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bell desktop app (Windows, macOS, Linux). Wraps the Bell web app.",
+  "license": "MIT",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}
